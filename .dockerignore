@@ -1,0 +1,12 @@
+.git
+.gitignore
+.env
+__pycache__
+*.pyc
+*.pyo
+downloads
+bot_data.json
+*.session
+*.session-journal
+.vscode
+.idea

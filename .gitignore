@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.py[cod]
+downloads/
+bot_data.json
+*.session
+*.session-journal
+.vscode/
+.idea/
