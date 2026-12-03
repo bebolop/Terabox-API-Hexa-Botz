@@ -14,6 +14,7 @@ This bot is powered by **[Hexa Store (@Hexa_StoreBot)](https://t.me/Hexa_StoreBo
 Anyone can use this template out of the box, or integrate the **Hexa Store TeraBox API** into your own bots and apps:
 
 - 🤖 **Get Free API / Bot:** [@Hexa_StoreBot](https://t.me/Hexa_StoreBot)
+- 🤖 **Live Test Bot:** [@Hexa_TeraBot](https://t.me/Hexa_TeraBot)
 - 🌐 **API Endpoint:** `https://hexastore.apps.mistral.run/v1/extract`
 - 🔑 **Free API Key (included in `.env.example`):** `hx_free_LQifbY0i3QbUPo_K4aMzgIFBKVncj_-f`
 - 📦 **Get your own / upgrade key:** Message **[@Hexa_StoreBot](https://t.me/Hexa_StoreBot)** or join **[Hexa Botz](https://t.me/Hexa_Botz)**
