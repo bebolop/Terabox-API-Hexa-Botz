@@ -4,7 +4,8 @@
 
 A production-ready **Telegram TeraBox Downloader Bot** built with **Pyrogram / Kurigram**, **`aria2c`**, and **FFmpeg**, powered by the **[Hexa Store](https://t.me/Hexa_StoreBot) Free TeraBox API** and created by **[Hexa Botz](https://t.me/Hexa_Botz)**.
 
-Send any TeraBox share link → fetch file metadata via **Hexa API** → download at high speed with **`aria2c`** → upload straight to Telegram.
+Send any TeraBox share link → fetch file metadata via **Hexa API** → download at high speed with **`aria2c`** → upload straight to Telegram..
+
 
 ---
 
